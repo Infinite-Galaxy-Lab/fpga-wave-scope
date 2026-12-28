@@ -1,0 +1,13 @@
+{
+  "top": "tb_scope_period",
+  "sources": ["../scope_period.v", "tb_scope_period.sv"],
+  "run_ns": 20000000,
+  "view_ns": 100000,
+  "timeout_seconds": 120,
+  "waves": [
+    {"path": "/tb_scope_period/period", "radix": "decimal"},
+    {"path": "/tb_scope_period/frequency", "radix": "decimal"},
+    {"path": "/tb_scope_period/errors", "radix": "decimal"},
+    {"path": "/tb_scope_period/done", "radix": "binary"}
+  ]
+}

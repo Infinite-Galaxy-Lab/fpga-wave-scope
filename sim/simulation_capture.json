@@ -1,0 +1,22 @@
+{
+  "top": "tb_scope_capture",
+  "sources": [
+    "../scope_period.v",
+    "../scope_capture.v",
+    "../scope_ac_rms.v",
+    "tb_scope_capture.sv"
+  ],
+  "run_ns": 2000000,
+  "view_ns": 5000,
+  "timeout_seconds": 120,
+  "waves": [
+    {
+      "path": "/tb_scope_capture/errors",
+      "radix": "decimal"
+    },
+    {
+      "path": "/tb_scope_capture/done",
+      "radix": "binary"
+    }
+  ]
+}

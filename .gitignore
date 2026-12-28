@@ -1,0 +1,9 @@
+/db/
+/incremental_db/
+/output_files/
+*.qws
+/sim/work/
+/sim/transcript
+*.wlf
+/sim/sim/
+/sim/modelsim.ini

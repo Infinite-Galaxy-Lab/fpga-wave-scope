@@ -1,0 +1,21 @@
+{
+  "top": "tb_wave_panel",
+  "sources": [
+    "../wave_tables.v",
+    "../wave_panel.v",
+    "tb_wave_panel.sv"
+  ],
+  "run_ns": 50000,
+  "view_ns": 16000,
+  "timeout_seconds": 120,
+  "waves": [
+    {
+      "path": "/tb_wave_panel/errors",
+      "radix": "decimal"
+    },
+    {
+      "path": "/tb_wave_panel/done",
+      "radix": "binary"
+    }
+  ]
+}

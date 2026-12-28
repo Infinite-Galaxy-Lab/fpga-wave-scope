@@ -1,0 +1,11 @@
+{
+  "top": "tb_scope_screen",
+  "sources": ["../scope_screen.v", "../font5x7.v", "../wave_number.v", "tb_scope_screen.sv"],
+  "run_ns": 35000,
+  "view_ns": 4000,
+  "timeout_seconds": 120,
+  "waves": [
+    {"path": "/tb_scope_screen/errors", "radix": "decimal"},
+    {"path": "/tb_scope_screen/done", "radix": "binary"}
+  ]
+}

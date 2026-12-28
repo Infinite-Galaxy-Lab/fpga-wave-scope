@@ -1,0 +1,36 @@
+{
+  "top": "tb_wave_top",
+  "sources": [
+    "../wave_tables.v",
+    "../wave_shape.v",
+    "../wave_dds_ab.v",
+    "../tlv5638.v",
+    "../key_filter.v",
+    "../panel_keys.v",
+    "../wave_panel.v",
+    "../tlv1549.v",
+    "../scope_period.v",
+    "../scope_capture.v",
+    "../scope_ac_rms.v",
+    "../scope_screen.v",
+    "../font5x7.v",
+    "../wave_number.v",
+    "../spi_byte.v",
+    "../st7789.v",
+    "../wave_top.v",
+    "tb_wave_top.sv"
+  ],
+  "run_ns": 11000000,
+  "view_ns": 65000,
+  "timeout_seconds": 120,
+  "waves": [
+    {
+      "path": "/tb_wave_top/errors",
+      "radix": "decimal"
+    },
+    {
+      "path": "/tb_wave_top/done",
+      "radix": "binary"
+    }
+  ]
+}

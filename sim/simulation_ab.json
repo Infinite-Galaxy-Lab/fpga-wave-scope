@@ -1,0 +1,24 @@
+{
+  "top": "tb_wave_dds_ab",
+  "sources": [
+    "../wave_tables.v",
+    "../wave_shape.v",
+    "../wave_dds.v",
+    "../wave_dds_ab.v",
+    "../tlv5638.v",
+    "tb_wave_dds_ab.sv"
+  ],
+  "run_ns": 8500000,
+  "view_ns": 120000,
+  "timeout_seconds": 120,
+  "waves": [
+    {
+      "path": "/tb_wave_dds_ab/errors",
+      "radix": "decimal"
+    },
+    {
+      "path": "/tb_wave_dds_ab/done",
+      "radix": "binary"
+    }
+  ]
+}

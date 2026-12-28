@@ -1,0 +1,20 @@
+{
+  "top": "tb_tlv1549",
+  "sources": [
+    "../tlv1549.v",
+    "tb_tlv1549.sv"
+  ],
+  "run_ns": 560000,
+  "view_ns": 500000,
+  "timeout_seconds": 120,
+  "waves": [
+    {
+      "path": "/tb_tlv1549/errors",
+      "radix": "decimal"
+    },
+    {
+      "path": "/tb_tlv1549/done",
+      "radix": "binary"
+    }
+  ]
+}
